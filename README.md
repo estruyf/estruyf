@@ -34,11 +34,11 @@ Most of them start with a problem I had myself. You can find all of them on my [
 ## ✍️ Latest posts
 
 <!--START_SECTION:feed-->
-* [The AI chaos beast in your head](https://www.eliostruyf.com/ai-chaos-beast-head/)
-* [Keeping GitHub Copilot on script during your demos](https://www.eliostruyf.com/keeping-github-copilot-script-demos/)
-* [Is AI taking the joy out of coding, or am I giving it away?](https://www.eliostruyf.com/ai-taking-joy-out-of-coding-or-giving-it-away/)
-* [Building my own AI cycling coach with Claude and Strava](https://www.eliostruyf.com/building-ai-cycling-coach-claude-strava/)
-* [Fix invalid Microsoft service API permissions in SharePoint](https://www.eliostruyf.com/fix-invalid-microsoft-service-api-permissions-sharepoint/)
+* [The AI chaos beast in your head](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;ai-chaos-beast-head&#x2F;)
+* [Keeping GitHub Copilot on script during your demos](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;keeping-github-copilot-script-demos&#x2F;)
+* [Is AI taking the joy out of coding, or am I giving it away?](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;ai-taking-joy-out-of-coding-or-giving-it-away&#x2F;)
+* [Building my own AI cycling coach with Claude and Strava](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;building-ai-cycling-coach-claude-strava&#x2F;)
+* [Fix invalid Microsoft service API permissions in SharePoint](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;fix-invalid-microsoft-service-api-permissions-sharepoint&#x2F;)
 <!--END_SECTION:feed-->
 
 ## 🎙 Speaking
