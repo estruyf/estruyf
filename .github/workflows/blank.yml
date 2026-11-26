@@ -2,7 +2,8 @@ name: Update this repo's README
 
 on:
   schedule:
-    - cron: 0 */1 * * *
+    # Every 6 hours is plenty for new posts and sponsorships
+    - cron: 0 */6 * * *
   workflow_dispatch:
 
 jobs:
@@ -11,7 +12,7 @@ jobs:
     steps:
       - uses: JasonEtco/rss-to-readme@v1
         with:
-          feed-url: https://feeds.feedburner.com/estruyf
+          feed-url: https://www.eliostruyf.com/feed.xml
           readme-section: feed
           empty-commits: false
       

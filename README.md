@@ -1,101 +1,66 @@
-![Elio Struyf](https://github.com/user-attachments/assets/15809079-ab48-4605-95aa-86e577e172e4)
+<a href="https://www.eliostruyf.com" title="Elio Struyf">
+  <img src="./assets/banner.png" alt="Elio Struyf: I build tools for developers. Microsoft 365 architect, speaker, GitHub Star, Microsoft MVP and Google Developer Expert." width="100%" />
+</a>
 
-
-<p align='center'>
-   <a href="https://www.eliostruyf.com" title="Website from Elio Struyf">
-     <img src="https://img.shields.io/badge/ElioStruyf-blog-%23025a5f.svg?&style=for-the-badge&logo=ElioStruyf&logoColor=white" />
-  </a>&nbsp;&nbsp;
-   <a href="https://mvp.microsoft.com/en-us/PublicProfile/5001411" title="MVP Profile from Elio Struyf">
-     <img src="https://img.shields.io/badge/MVP-%230078d4.svg?&style=for-the-badge&logo=microsoft&logoColor=white" />
-   </a>&nbsp;&nbsp;
-   <a href="https://stars.github.com/profiles/estruyf/" title="GitHub Star Profile from Elio Struyf">
-     <img src="https://img.shields.io/badge/GitHub Star-%23d4af37.svg?&style=for-the-badge&logo=github&logoColor=white" />
-  </a>&nbsp;&nbsp;
-   <a href="https://developers.google.com/profile/u/eliostruyf" title="GDE Profile from Elio Struyf">
-     <img src="https://img.shields.io/badge/GDE-%234285f4.svg?&style=for-the-badge&logo=Google&logoColor=white" />
-   </a>
-</p> 
-
-<p align='center'>
-   <a href="https://www.eliostruyf.com/contact" title="Contact me">
-    <img src="https://img.shields.io/badge/Struyf%20Consulting-Need%20Help%3F-%23025a5f.svg?&style=for-the-badge" />        
-  </a>
+<p align="center">
+  <a href="https://www.eliostruyf.com">Website</a> ·
+  <a href="https://www.linkedin.com/in/estruyf">LinkedIn</a> ·
+  <a href="https://bsky.app/profile/eliostruyf.com">Bluesky</a> ·
+  <a href="https://twitter.com/eliostruyf">X</a> ·
+  <a href="https://youtube.com/@eliostruyf">YouTube</a> ·
+  <a href="https://marketplace.visualstudio.com/publishers/eliostruyf">VS Code extensions</a>
 </p>
 
-<p align='center'>
-   <a href="https://pimpyourowndevice.com/">
-     <img src="https://img.shields.io/badge/Stickers-%2317a2b8.svg?&style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAOCAYAAADwikbvAAAACXBIWXMAAC4jAAAuIwF4pT92AAAGX2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNi4wLWMwMDIgNzkuMTY0NDYwLCAyMDIwLzA1LzEyLTE2OjA0OjE3ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjEuMiAoTWFjaW50b3NoKSIgeG1wOkNyZWF0ZURhdGU9IjIwMjAtMDctMTNUMTE6MzU6MjcrMDI6MDAiIHhtcDpNb2RpZnlEYXRlPSIyMDIwLTA3LTEzVDExOjM2OjMwKzAyOjAwIiB4bXA6TWV0YWRhdGFEYXRlPSIyMDIwLTA3LTEzVDExOjM2OjMwKzAyOjAwIiBkYzpmb3JtYXQ9ImltYWdlL3BuZyIgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIgcGhvdG9zaG9wOklDQ1Byb2ZpbGU9InNSR0IgSUVDNjE5NjYtMi4xIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjgzYTZkNjM1LTYzMGItNDNlZS1hMmYxLWZkMDc4NDA0ODVmOCIgeG1wTU06RG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOjQwNTU5YTc3LTQyMDAtMzQ0YS1hNTQ5LWI4YzQ1M2RlMjkyYiIgeG1wTU06T3JpZ2luYWxEb2N1bWVudElEPSJ4bXAuZGlkOmZjZDA0NmMwLTEyMjQtNDBkMS05MjFkLWNlNjE0Y2Y2Y2NkNCI+IDx4bXBNTTpIaXN0b3J5PiA8cmRmOlNlcT4gPHJkZjpsaSBzdEV2dDphY3Rpb249ImNyZWF0ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6ZmNkMDQ2YzAtMTIyNC00MGQxLTkyMWQtY2U2MTRjZjZjY2Q0IiBzdEV2dDp3aGVuPSIyMDIwLTA3LTEzVDExOjM1OjI3KzAyOjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgMjEuMiAoTWFjaW50b3NoKSIvPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0iY29udmVydGVkIiBzdEV2dDpwYXJhbWV0ZXJzPSJmcm9tIGFwcGxpY2F0aW9uL3ZuZC5hZG9iZS5waG90b3Nob3AgdG8gaW1hZ2UvcG5nIi8+IDxyZGY6bGkgc3RFdnQ6YWN0aW9uPSJzYXZlZCIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDo4M2E2ZDYzNS02MzBiLTQzZWUtYTJmMS1mZDA3ODQwNDg1ZjgiIHN0RXZ0OndoZW49IjIwMjAtMDctMTNUMTE6MzY6MzArMDI6MDAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCAyMS4yIChNYWNpbnRvc2gpIiBzdEV2dDpjaGFuZ2VkPSIvIi8+IDwvcmRmOlNlcT4gPC94bXBNTTpIaXN0b3J5PiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PvdIEpUAAADJSURBVCiRndExagJRGEXhM1MEIgQMWAVESXrXIKTKAmws0li4AFsbV5ANhGzDBQhpBE0XSNqkciwl5bFwRobxZUzehVfd+zX/S1Ty3AFjoA28As/AT949Ag9ABrwAawBU1KGnydSB+hbopiqJegN88//cp8AkAgKMUqAXia9SDseJSZaoLWATgfvFtZ8CF63LXD1+Ferqj3BbmDK+VN/PwJ3aCWHUhvpRA2/L+ypGvVCXFfildqvbEC7eIoefajO0qcOoM/X6t34PahW0rO4tQMsAAAAASUVORK5CYII=" />
-  </a>&nbsp;&nbsp;
-   <a href="https://twitter.com/eliostruyf">
-     <img src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white&countColor=%232ea44f" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/estruyf">
-     <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>&nbsp;&nbsp;
-  <a href="https://instagram.com/eliostruyf">
-    <img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />        
-  </a>&nbsp;&nbsp;
-  <a href="https://marketplace.visualstudio.com/publishers/eliostruyf">
-    <img src="https://img.shields.io/badge/vscode extensions-%23007ACC.svg?&style=for-the-badge&logo=visual-studio-code&logoColor=white" />        
-  </a>
-</p>
+Hi, I'm Elio 👋 I build tools for developers, and I talk about how we work.
 
-## 👨‍💻 About me
+By day, I'm an independent Microsoft 365 architect at [Struyf Consulting](https://struyfconsulting.be), working with product teams on SharePoint Framework solutions, end-to-end testing with Playwright, and CI/CD on GitHub. The rest of the time I build the tools I need myself, and share what I learn on [my blog](https://www.eliostruyf.com) and on stage.
 
-Elio Struyf has led a remarkable career as an award-winning Engineering Lead, a trusted information technology thought-leader, and an energizing public speaker with over a decade of experience facilitating events and conferences across Europe.
+Lately, that is mostly about working with AI coding agents: what they speed up, and what they cost our focus.
 
-Over his career, he has been invited to numerous cities including Barcelona, London, Paris, and Stockholm, where he has spoken on thought-provoking, development-related topics on Microsoft 365, SharePoint, and Azure DevOps. His extensive knowledge has seen him recognized as a [Microsoft MVP](https://mvp.microsoft.com/en-us/PublicProfile/5001411) nine times, as a [GitHub Star](https://stars.github.com/profiles/estruyf/) twice, a [Google Developer Experts](https://developers.google.com/profile/u/eliostruyf) member, and he has been recognized as a SharePoint/Microsoft 365 Top 25 Influencer four times.
+## 🛠 What I'm building
 
-Today, along with acting as VP of BIWUG (Belgian Information Worker User Group), Elio works as an independent contractor for his own consulting company, Struyf Consulting.
+| | Project | |
+|---|---|---|
+| 🆕 | **[Seshboard](https://seshboard.app)**: run Claude Code, GitHub Copilot, Codex and Antigravity sessions side by side, and always know which one needs you | [![Stars](https://img.shields.io/github/stars/estruyf/seshboard?style=flat-square&label=%E2%98%85&color=ff7a3d)](https://github.com/estruyf/seshboard) |
+| 🎬 | **[Demo Time](https://demotime.show)**: script your coding demos in VS Code. No typos, no missteps | [![Stars](https://img.shields.io/github/stars/estruyf/vscode-demo-time?style=flat-square&label=%E2%98%85&color=ff7a3d)](https://github.com/estruyf/vscode-demo-time) |
+| 📝 | **[Front Matter CMS](https://frontmatter.codes)**: a headless CMS that runs inside VS Code | [![Stars](https://img.shields.io/github/stars/estruyf/vscode-front-matter?style=flat-square&label=%E2%98%85&color=ff7a3d)](https://github.com/estruyf/vscode-front-matter) |
+| 🎤 | **[EngageTime](https://engagetime.live)**: stay connected with your audience after the talk | |
+| 🖥 | **[Teleport](https://github.com/estruyf/teleport)**: use apps from another Mac as if they were right here | |
+| 🧪 | **[Playwright GitHub Actions reporter](https://github.com/estruyf/playwright-github-actions-reporter)**: your test results in the workflow summary | [![Stars](https://img.shields.io/github/stars/estruyf/playwright-github-actions-reporter?style=flat-square&label=%E2%98%85&color=ff7a3d)](https://github.com/estruyf/playwright-github-actions-reporter) |
+| 👀 | **[Visitor Badge](https://visitorbadge.io)**: visitor counters for your site or GitHub profile, 2M+ requests a month | [![Stars](https://img.shields.io/github/stars/estruyf/web-visitorbadge-nextjs?style=flat-square&label=%E2%98%85&color=ff7a3d)](https://github.com/estruyf/web-visitorbadge-nextjs) |
 
-Elio remains a sought-after speaker at various Microsoft-related community events and conferences, where he inspires, educates, and creates authentic connections with technology professionals and developers across Europe.
+Most of them start with a problem I had myself. You can find all of them on my [projects page](https://www.eliostruyf.com/projects/).
 
-## 🖋 Blogging
+## ✍️ Latest posts
 
 <!--START_SECTION:feed-->
-* [Why GitHub Copilot CLI is my new go-to for heavy lifting](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;github-copilot-cli-heavy-lifting&#x2F;)
-* [Switching from Apple Watch Ultra to Garmin Venu 4](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;apple-watch-ultra-to-garmin-venu-4&#x2F;)
-* [Control Your Mac with a 3-Button Voice Setup](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;control-mac-3-button-voice-setup&#x2F;)
-* [Are We Killing Indie Development with AI?](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;killing-indie-development-with-ai&#x2F;)
-* [Stop typing, start talking](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;stop-typing-start-talking&#x2F;)
+* [The AI chaos beast in your head](https://www.eliostruyf.com/ai-chaos-beast-head/)
+* [Keeping GitHub Copilot on script during your demos](https://www.eliostruyf.com/keeping-github-copilot-script-demos/)
+* [Is AI taking the joy out of coding, or am I giving it away?](https://www.eliostruyf.com/ai-taking-joy-out-of-coding-or-giving-it-away/)
+* [Building my own AI cycling coach with Claude and Strava](https://www.eliostruyf.com/building-ai-cycling-coach-claude-strava/)
+* [Fix invalid Microsoft service API permissions in SharePoint](https://www.eliostruyf.com/fix-invalid-microsoft-service-api-permissions-sharepoint/)
 <!--END_SECTION:feed-->
-
-<!-- <embed type="image/svg+xml" src="https://estruyf-github.azurewebsites.net/api/RssSvg?url=https://feeds.feedburner.com/estruyf&nr=5&sanitize=true"/> -->
 
 ## 🎙 Speaking
 
-Elio speaks at various conferences. If you want to have him at your conference ping him via mail at elio@struyfconsulting.be. You can check out his [session list](https://www.eliostruyf.com/sessions/).
+My current talk is **The AI chaos beast in your head**: how AI made us faster than ever, why so many of us end the day drained, and the boundaries that help. It is available as a talk, or with an extra 30 minutes of open mic. ([slides](./presentations/2026/the-ai-chaos_Elio-Struyf.pdf))
 
-## 🔖 Projects
+Want me at your event? Everything you need is in my [speaker kit](https://www.eliostruyf.com/sessions/), and all past and upcoming talks are on my [speaking page](https://www.eliostruyf.com/speaking/).
 
-Elio loves to code, and that you might find some hidden treasures in his repositories. Here is a list of useful projects he frequently uses himself:
+## 🏅 Recognition
 
-- [Front Matter CMS](https://frontmatter.codes): Headless CMS right in your Visual Studio Code editor
-- [Demo Time](https://demotime.elio.dev): Script your coding demos to perfection with this VS Code extension – no typos, no missteps, just flawless, stress-free presentations every time. Execute each demo step seamlessly, just like advancing through a presentation!
-- [TypeScript Barrel Generator](https://marketplace.visualstudio.com/items?itemName=eliostruyf.vscode-typescript-exportallmodules): Visual Studio Code extension which generates an `index.ts` file with all the module exports from the current directory
-- [unicorn-busy-server](https://github.com/estruyf/unicorn-busy-server): Simple busy light server for Raspberry Pi Zero and Pimoroni Unicorn Hat
-- ...
+[Microsoft MVP](https://mvp.microsoft.com/en-us/PublicProfile/5001411) since 2015 · [GitHub Star](https://stars.github.com/profiles/estruyf/) · [Google Developer Expert](https://developers.google.com/profile/u/eliostruyf)
 
-## 👨‍🎤 Stickers
+## 💛 Support my work
 
-Together with Luise Freese, Elio owns a side hustle/business called [Pimp Your Own Device](https://pimpyourowndevice.com/). The company is all about stickers. Stickers are what makes you unique in the technology community. Some people refer to it as prison tattoos.
-
-We find laptops just dull and want to spice them up with some sticker art. As there are many cool stickers available at conferences, it is not always easy for everyone to get them. That is what inspired us to start this business. We want to make it easier for everyone to get these cool stickers. Are you interested? Come and check us out at [https://pimpyourowndevice.com](https://pimpyourowndevice.com).
-
-## 👀 Find out more about me
-
-- Email: elio@struyfconsulting.be
-- Twitter: [@eliostruyf](https://twitter.com/eliostruyf)
-- LinkedIn: [linkedin.com/in/estruyf/](https://www.linkedin.com/in/estruyf/)
-- Blog: [eliostruyf.com](https://www.eliostruyf.com)
+If one of my tools saves you time, you can [sponsor me on GitHub](https://github.com/sponsors/estruyf). It goes straight into keeping these tools alive.
 
 <!-- SPONSORSHIP-DATA:START -->
 
 <!-- SPONSORSHIP-DATA:END -->
 
-
-<p align='center'>
-   <a href="https://github.com/estruyf/github-visitors-badge">
-      <img src="https://api.visitorbadge.io/api/VisitorHit?user=estruyf&repo=estruyf&countColor=%237B1E7A" />
-   </a>
+<p align="center">
+  <a href="https://visitorbadge.io">
+    <img src="https://api.visitorbadge.io/api/VisitorHit?user=estruyf&repo=estruyf&countColor=%23c2410c" alt="Visitors" />
+  </a>
 </p>

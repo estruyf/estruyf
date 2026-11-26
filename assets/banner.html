@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  :root { --bg:#09090b; --fg:#f4f4f5; --muted:#a1a1aa; --accent:#ff7a3d; --chip:#18181b; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1600px; height:440px; overflow:hidden; background:var(--bg); }
+  body { font-family: Inter, system-ui, sans-serif; color:var(--fg); position:relative; }
+  .grid { position:absolute; inset:0;
+    background-image: radial-gradient(circle, rgba(255,255,255,.08) 1.2px, transparent 1.6px);
+    background-size: 24px 24px;
+    -webkit-mask-image: linear-gradient(90deg,#000 0%,rgba(0,0,0,.4) 45%,transparent 70%);
+            mask-image: linear-gradient(90deg,#000 0%,rgba(0,0,0,.4) 45%,transparent 70%); }
+  .glow { position:absolute; width:1000px; height:1000px; right:-300px; top:-560px;
+    background: radial-gradient(circle, rgba(255,122,61,.20) 0%, rgba(255,122,61,.06) 35%, transparent 65%); }
+  .content { position:absolute; left:80px; top:0; bottom:0; width:1000px; display:flex; flex-direction:column; justify-content:center; }
+  .block { border-left:4px solid var(--accent); padding-left:28px; position:relative; }
+  .block::before { content:""; position:absolute; left:-10px; top:0; width:16px; height:16px; background:var(--accent); }
+  .eyebrow { font-family:"JetBrains Mono", monospace; font-size:20px; color:var(--accent); margin-bottom:10px; }
+  h1 { font-size:68px; font-weight:900; letter-spacing:-0.035em; line-height:1.02; }
+  h1 .dot { color:var(--accent); }
+  .sub { margin-top:16px; font-size:24px; color:var(--muted); letter-spacing:-0.01em; }
+  .chips { display:flex; gap:10px; margin-top:30px; flex-wrap:wrap; }
+  .chip { font-family:"JetBrains Mono", monospace; font-size:17px; font-weight:500; padding:7px 14px; background:var(--chip); color:#d4d4d8; }
+  .chip.award { border-left:4px solid var(--accent); }
+  .photo { position:absolute; right:40px; bottom:0; width:400px; }
+  .photo img { width:100%; display:block; filter:grayscale(100%);
+    -webkit-mask-image: linear-gradient(to left, transparent 0%, black 15%);
+            mask-image: linear-gradient(to left, transparent 0%, black 15%); }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="glow"></div>
+  <div class="content">
+    <div class="block">
+      <div class="eyebrow">// Elio Struyf</div>
+      <h1>I build tools for developers<span class="dot">.</span></h1>
+      <div class="sub">Microsoft 365 architect · speaker · shipping with AI agents every day</div>
+    </div>
+    <div class="chips">
+      <span class="chip award">GitHub Star</span>
+      <span class="chip award">Microsoft MVP</span>
+      <span class="chip award">Google Developer Expert</span>
+    </div>
+  </div>
+  <div class="photo"><img src="https://elio.dev/eliostruyf_2024_bw_cutout.png" alt=""></div>
+</body>
+</html>
