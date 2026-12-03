@@ -34,11 +34,11 @@ Most of them start with a problem I had myself. You can find all of them on my [
 ## ✍️ Latest posts
 
 <!--START_SECTION:feed-->
+* [Productive but tired: three rooms, the same answer](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;productive-tired-rooms-answer&#x2F;)
 * [Why I built my own app to manage my AI coding agents](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;built-app-manage-ai-coding-agents&#x2F;)
 * [The AI chaos beast in your head](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;ai-chaos-beast-head&#x2F;)
 * [Keeping GitHub Copilot on script during your demos](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;keeping-github-copilot-script-demos&#x2F;)
 * [Is AI taking the joy out of coding, or am I giving it away?](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;ai-taking-joy-out-of-coding-or-giving-it-away&#x2F;)
-* [Building my own AI cycling coach with Claude and Strava](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;building-ai-cycling-coach-claude-strava&#x2F;)
 <!--END_SECTION:feed-->
 
 ## 🎙 Speaking
