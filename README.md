@@ -34,11 +34,11 @@ Most of them start with a problem I had myself. You can find all of them on my [
 ## ✍️ Latest posts
 
 <!--START_SECTION:feed-->
+* [Reflecting on 2026: The year I stopped opening VS Code](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;reflecting-2026-year-stopped-opening-code&#x2F;)
 * [Reviewing of the NuPhy Air100 V3 for developers](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;reviewing-nuphy-air100-v3-developers&#x2F;)
 * [Why I’d like WebMCP support in Microsoft 365 Copilot](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;i%E2%80%99d-webmcp-support-microsoft-365-copilot&#x2F;)
 * [Productive but tired: three rooms, the same answer](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;productive-tired-rooms-answer&#x2F;)
 * [Why I built my own app to manage my AI coding agents](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;built-app-manage-ai-coding-agents&#x2F;)
-* [The AI chaos beast in your head](https:&#x2F;&#x2F;www.eliostruyf.com&#x2F;ai-chaos-beast-head&#x2F;)
 <!--END_SECTION:feed-->
 
 ## 🎙 Speaking
